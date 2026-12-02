@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your deployed GitHub Pages sitemap URL.
+Sitemap: https://YOUR-GITHUB-PAGES-DOMAIN/sitemap.xml
